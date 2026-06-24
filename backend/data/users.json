@@ -1,0 +1,123 @@
+[
+  {
+    "_id": "300221ec-97dc-4e06-8a87-4717f925f595",
+    "createdAt": "2026-06-13T06:24:34.373Z",
+    "updatedAt": "2026-06-13T06:24:34.373Z",
+    "name": "Test Admin",
+    "email": "testadmin@example.com",
+    "password": "$2a$10$JojM5yPhOSyDv.mx4DeGoOtK9uDPEwB9xFMROM4LsWbvWPzDQBJ5m",
+    "role": "admin",
+    "phone": "+1 555-9999",
+    "id": "300221ec-97dc-4e06-8a87-4717f925f595"
+  },
+  {
+    "_id": "e79cb73b-48cf-4a37-9bd0-f7034c5ad2f7",
+    "createdAt": "2026-06-14T04:00:00.000Z",
+    "updatedAt": "2026-06-14T04:00:00.000Z",
+    "name": "Alice Smith",
+    "email": "alice@example.com",
+    "password": "$2a$10$JojM5yPhOSyDv.mx4DeGoOtK9uDPEwB9xFMROM4LsWbvWPzDQBJ5m",
+    "role": "customer",
+    "phone": "+1 555-0001",
+    "id": "e79cb73b-48cf-4a37-9bd0-f7034c5ad2f7"
+  },
+  {
+    "_id": "1c22ff5d-bf79-4560-bf65-fcfb9643d2c8",
+    "createdAt": "2026-06-14T04:00:00.000Z",
+    "updatedAt": "2026-06-14T04:00:00.000Z",
+    "name": "Bob Jones",
+    "email": "bob@example.com",
+    "password": "$2a$10$JojM5yPhOSyDv.mx4DeGoOtK9uDPEwB9xFMROM4LsWbvWPzDQBJ5m",
+    "role": "customer",
+    "phone": "+1 555-0002",
+    "id": "1c22ff5d-bf79-4560-bf65-fcfb9643d2c8"
+  },
+  {
+    "_id": "2e8dfc0b-117b-402a-9694-82ee178bc1cf",
+    "createdAt": "2026-06-14T04:00:00.000Z",
+    "updatedAt": "2026-06-14T04:00:00.000Z",
+    "name": "Charlie Brown",
+    "email": "customer@example.com",
+    "password": "$2a$10$JojM5yPhOSyDv.mx4DeGoOtK9uDPEwB9xFMROM4LsWbvWPzDQBJ5m",
+    "role": "customer",
+    "phone": "+1 555-0003",
+    "id": "2e8dfc0b-117b-402a-9694-82ee178bc1cf"
+  },
+  {
+    "_id": "087b0378-264f-412b-990e-699f8729ed16",
+    "createdAt": "2026-06-14T05:06:45.479Z",
+    "updatedAt": "2026-06-14T05:06:45.479Z",
+    "name": "Nandhini Mithra",
+    "email": "iamnandhinimithra@gmail.com",
+    "password": "$2a$10$Y2/QFZtC.u8UlEAjRzE2MuLFFMT06G17JNtPiNLiQ.KvzsvPPm1mK",
+    "role": "customer",
+    "phone": "8098989949",
+    "id": "087b0378-264f-412b-990e-699f8729ed16"
+  },
+  {
+    "_id": "28246122-2631-4b70-be3f-e7b73f0c22c0",
+    "createdAt": "2026-06-22T05:49:59.552Z",
+    "updatedAt": "2026-06-22T05:49:59.552Z",
+    "name": "Mithra",
+    "email": "iammithra@gmail.com",
+    "password": "$2a$10$RZ2P/vKznn9bZtMqMn7UouI3ZFhK4CogF9RSbc6d7MUIalZhuPZsS",
+    "role": "customer",
+    "phone": "8098989970",
+    "id": "28246122-2631-4b70-be3f-e7b73f0c22c0"
+  },
+  {
+    "_id": "9c1d0fcc-dff7-461c-a9d1-3facbcaadd45",
+    "createdAt": "2026-06-22T06:01:27.565Z",
+    "updatedAt": "2026-06-22T06:01:27.565Z",
+    "name": "Nandhini ",
+    "email": "iamnandhini@gmail.com",
+    "password": "$2a$10$hVgKBcdV2ff0ajIFk7Yyv.w.9XvrqTXFd8lOsbFRriwEgkhil.Uj6",
+    "role": "staff",
+    "phone": "9786379990",
+    "id": "9c1d0fcc-dff7-461c-a9d1-3facbcaadd45"
+  },
+  {
+    "_id": "d86961d4-8647-424c-9168-8e1caf4c0090",
+    "createdAt": "2026-06-22T06:05:35.983Z",
+    "updatedAt": "2026-06-22T06:05:35.983Z",
+    "name": "Nand",
+    "email": "inand@gmail.com",
+    "password": "$2a$10$nIgQAvgkEmrVZZP7HxaR9.pm1UTjWFRQJvXQy5rw09etLJL/..192",
+    "role": "admin",
+    "phone": "8098989949",
+    "id": "d86961d4-8647-424c-9168-8e1caf4c0090"
+  },
+  {
+    "_id": "f420f896-7998-4a5e-8aa8-8a7d0f022132",
+    "createdAt": "2026-06-22T06:08:12.721Z",
+    "updatedAt": "2026-06-22T06:08:12.721Z",
+    "name": " Mithra",
+    "email": "imithra@gmail.com",
+    "password": "$2a$10$ECwBkx/6hRnSu7NIlVVtD.ZaHKc6Wah1h34peLUopB.HMTc1sJUUu",
+    "role": "customer",
+    "phone": "0909879",
+    "id": "f420f896-7998-4a5e-8aa8-8a7d0f022132"
+  },
+  {
+    "_id": "ccee3771-b6ac-4912-b89d-9af2775e7d95",
+    "createdAt": "2026-06-23T07:17:19.451Z",
+    "updatedAt": "2026-06-23T07:17:19.451Z",
+    "name": "Test Admin",
+    "email": "testadmin-1782199039340@example.com",
+    "password": "$2a$10$JYS3Ejz8ec46Bbr9QBoj6eRHAN5ZltXdOfs5mAY63Zq5DCJ3l8H0G",
+    "role": "admin",
+    "phone": "+1 555-9999",
+    "id": "ccee3771-b6ac-4912-b89d-9af2775e7d95"
+  },
+  {
+    "_id": "19c91493-a6bd-4099-84d0-dde2e5d3c0a1",
+    "createdAt": "2026-06-23T07:19:49.953Z",
+    "updatedAt": "2026-06-23T07:19:49.953Z",
+    "name": "Test Admin",
+    "email": "testadmin-1782199189835@example.com",
+    "password": "$2a$10$bIgn4STWCoyiIG8NkuCjpuF.2yMRwi3nZdT.P1kuByPjIZBU/m3Ru",
+    "role": "admin",
+    "phone": "+1 555-9999",
+    "id": "19c91493-a6bd-4099-84d0-dde2e5d3c0a1"
+  }
+]

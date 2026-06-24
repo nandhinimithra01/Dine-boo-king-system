@@ -1,0 +1,28 @@
+[
+  {
+    "_id": "b3f0dfb2-9a00-4bbf-ae31-703fae12bf22",
+    "createdAt": "2026-06-14T04:40:00.000Z",
+    "updatedAt": "2026-06-14T04:40:00.000Z",
+    "user": "e79cb73b-48cf-4a37-9bd0-f7034c5ad2f7",
+    "restaurant": "a682e390-159c-4ed5-8877-03fd8f52081a",
+    "date": "2026-06-14",
+    "slot": "08:00 PM",
+    "guestCount": 2,
+    "status": "waiting",
+    "queuePosition": 1,
+    "id": "b3f0dfb2-9a00-4bbf-ae31-703fae12bf22"
+  },
+  {
+    "_id": "f58dcf0b-22bb-402a-9694-82ee178bc1d1",
+    "createdAt": "2026-06-14T04:45:00.000Z",
+    "updatedAt": "2026-06-14T04:45:00.000Z",
+    "user": "1c22ff5d-bf79-4560-bf65-fcfb9643d2c8",
+    "restaurant": "c390dfb4-5d91-4a6f-84ef-f6c2503c1e24",
+    "date": "2026-06-14",
+    "slot": "01:00 PM",
+    "guestCount": 4,
+    "status": "waiting",
+    "queuePosition": 1,
+    "id": "f58dcf0b-22bb-402a-9694-82ee178bc1d1"
+  }
+]

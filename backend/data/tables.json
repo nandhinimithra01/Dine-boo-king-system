@@ -1,0 +1,470 @@
+[
+  {
+    "_id": "5a059177-0428-4919-b5bb-d1acb836d0da",
+    "createdAt": "2026-06-13T06:24:33.182Z",
+    "updatedAt": "2026-06-13T06:24:33.182Z",
+    "restaurant": "a682e390-159c-4ed5-8877-03fd8f52081a",
+    "tableNumber": "T1",
+    "capacity": 2,
+    "position": {
+      "x": 15,
+      "y": 20
+    },
+    "id": "5a059177-0428-4919-b5bb-d1acb836d0da"
+  },
+  {
+    "_id": "ff796a4e-60fa-4628-af09-899f8ef7640d",
+    "createdAt": "2026-06-13T06:24:33.183Z",
+    "updatedAt": "2026-06-13T06:24:33.183Z",
+    "restaurant": "a682e390-159c-4ed5-8877-03fd8f52081a",
+    "tableNumber": "T2",
+    "capacity": 2,
+    "position": {
+      "x": 15,
+      "y": 50
+    },
+    "id": "ff796a4e-60fa-4628-af09-899f8ef7640d"
+  },
+  {
+    "_id": "cdb97601-4b3d-44e2-9c3b-b76b0189f56c",
+    "createdAt": "2026-06-13T06:24:33.183Z",
+    "updatedAt": "2026-06-13T06:24:33.183Z",
+    "restaurant": "a682e390-159c-4ed5-8877-03fd8f52081a",
+    "tableNumber": "T3",
+    "capacity": 2,
+    "position": {
+      "x": 15,
+      "y": 80
+    },
+    "id": "cdb97601-4b3d-44e2-9c3b-b76b0189f56c"
+  },
+  {
+    "_id": "b53e233a-19e2-44fe-afd2-8e62432729b5",
+    "createdAt": "2026-06-13T06:24:33.184Z",
+    "updatedAt": "2026-06-13T06:24:33.184Z",
+    "restaurant": "a682e390-159c-4ed5-8877-03fd8f52081a",
+    "tableNumber": "T4",
+    "capacity": 4,
+    "position": {
+      "x": 50,
+      "y": 20
+    },
+    "id": "b53e233a-19e2-44fe-afd2-8e62432729b5"
+  },
+  {
+    "_id": "a176bd82-c4f9-4092-aec8-b062e3b03682",
+    "createdAt": "2026-06-13T06:24:33.184Z",
+    "updatedAt": "2026-06-13T06:24:33.184Z",
+    "restaurant": "a682e390-159c-4ed5-8877-03fd8f52081a",
+    "tableNumber": "T5",
+    "capacity": 4,
+    "position": {
+      "x": 50,
+      "y": 50
+    },
+    "id": "a176bd82-c4f9-4092-aec8-b062e3b03682"
+  },
+  {
+    "_id": "2f297300-c893-4104-9fce-02f35998756f",
+    "createdAt": "2026-06-13T06:24:33.185Z",
+    "updatedAt": "2026-06-13T06:24:33.185Z",
+    "restaurant": "a682e390-159c-4ed5-8877-03fd8f52081a",
+    "tableNumber": "T6",
+    "capacity": 4,
+    "position": {
+      "x": 50,
+      "y": 80
+    },
+    "id": "2f297300-c893-4104-9fce-02f35998756f"
+  },
+  {
+    "_id": "c703f979-073e-4352-a1a0-e6d878353f52",
+    "createdAt": "2026-06-13T06:24:33.185Z",
+    "updatedAt": "2026-06-13T06:24:33.185Z",
+    "restaurant": "a682e390-159c-4ed5-8877-03fd8f52081a",
+    "tableNumber": "T7",
+    "capacity": 6,
+    "position": {
+      "x": 85,
+      "y": 20
+    },
+    "id": "c703f979-073e-4352-a1a0-e6d878353f52"
+  },
+  {
+    "_id": "589f3bf7-0823-408c-8b5e-5d98bf9ae0eb",
+    "createdAt": "2026-06-13T06:24:33.186Z",
+    "updatedAt": "2026-06-13T06:24:33.186Z",
+    "restaurant": "a682e390-159c-4ed5-8877-03fd8f52081a",
+    "tableNumber": "T8",
+    "capacity": 6,
+    "position": {
+      "x": 85,
+      "y": 50
+    },
+    "id": "589f3bf7-0823-408c-8b5e-5d98bf9ae0eb"
+  },
+  {
+    "_id": "8885bf5d-88a9-465b-bea5-4e1286036f03",
+    "createdAt": "2026-06-13T06:24:33.186Z",
+    "updatedAt": "2026-06-13T06:24:33.186Z",
+    "restaurant": "a682e390-159c-4ed5-8877-03fd8f52081a",
+    "tableNumber": "T9",
+    "capacity": 8,
+    "position": {
+      "x": 85,
+      "y": 80
+    },
+    "id": "8885bf5d-88a9-465b-bea5-4e1286036f03"
+  },
+  {
+    "_id": "15b0c644-bc8b-4fff-92a9-fca6f3cc2e17",
+    "createdAt": "2026-06-13T06:24:33.187Z",
+    "updatedAt": "2026-06-13T06:24:33.187Z",
+    "restaurant": "957a671a-2672-4f1f-9fd2-514f039eb735",
+    "tableNumber": "T1",
+    "capacity": 2,
+    "position": {
+      "x": 15,
+      "y": 20
+    },
+    "id": "15b0c644-bc8b-4fff-92a9-fca6f3cc2e17"
+  },
+  {
+    "_id": "def4ca15-d423-426d-b98a-3c1050e9cbc9",
+    "createdAt": "2026-06-13T06:24:33.188Z",
+    "updatedAt": "2026-06-13T06:24:33.188Z",
+    "restaurant": "957a671a-2672-4f1f-9fd2-514f039eb735",
+    "tableNumber": "T2",
+    "capacity": 2,
+    "position": {
+      "x": 15,
+      "y": 50
+    },
+    "id": "def4ca15-d423-426d-b98a-3c1050e9cbc9"
+  },
+  {
+    "_id": "f14191e4-3286-4df1-aff1-8b0c1117e163",
+    "createdAt": "2026-06-13T06:24:33.189Z",
+    "updatedAt": "2026-06-13T06:24:33.189Z",
+    "restaurant": "957a671a-2672-4f1f-9fd2-514f039eb735",
+    "tableNumber": "T3",
+    "capacity": 2,
+    "position": {
+      "x": 15,
+      "y": 80
+    },
+    "id": "f14191e4-3286-4df1-aff1-8b0c1117e163"
+  },
+  {
+    "_id": "5e044270-8f03-4de3-bbe5-ad685557ad57",
+    "createdAt": "2026-06-13T06:24:33.190Z",
+    "updatedAt": "2026-06-13T06:24:33.190Z",
+    "restaurant": "957a671a-2672-4f1f-9fd2-514f039eb735",
+    "tableNumber": "T4",
+    "capacity": 4,
+    "position": {
+      "x": 50,
+      "y": 20
+    },
+    "id": "5e044270-8f03-4de3-bbe5-ad685557ad57"
+  },
+  {
+    "_id": "8ceeae1f-7035-4a4f-babe-0db4accb0d8a",
+    "createdAt": "2026-06-13T06:24:33.191Z",
+    "updatedAt": "2026-06-13T06:24:33.191Z",
+    "restaurant": "957a671a-2672-4f1f-9fd2-514f039eb735",
+    "tableNumber": "T5",
+    "capacity": 4,
+    "position": {
+      "x": 50,
+      "y": 50
+    },
+    "id": "8ceeae1f-7035-4a4f-babe-0db4accb0d8a"
+  },
+  {
+    "_id": "c8efc822-922b-4a5a-844d-d3367d0b98da",
+    "createdAt": "2026-06-13T06:24:33.191Z",
+    "updatedAt": "2026-06-13T06:24:33.191Z",
+    "restaurant": "957a671a-2672-4f1f-9fd2-514f039eb735",
+    "tableNumber": "T6",
+    "capacity": 4,
+    "position": {
+      "x": 50,
+      "y": 80
+    },
+    "id": "c8efc822-922b-4a5a-844d-d3367d0b98da"
+  },
+  {
+    "_id": "2729c531-3333-4672-905a-c0eded7d8252",
+    "createdAt": "2026-06-13T06:24:33.192Z",
+    "updatedAt": "2026-06-13T06:24:33.192Z",
+    "restaurant": "957a671a-2672-4f1f-9fd2-514f039eb735",
+    "tableNumber": "T7",
+    "capacity": 6,
+    "position": {
+      "x": 85,
+      "y": 20
+    },
+    "id": "2729c531-3333-4672-905a-c0eded7d8252"
+  },
+  {
+    "_id": "b359e1bc-2a16-472c-9f98-a95d46c65ad8",
+    "createdAt": "2026-06-13T06:24:33.193Z",
+    "updatedAt": "2026-06-13T06:24:33.193Z",
+    "restaurant": "957a671a-2672-4f1f-9fd2-514f039eb735",
+    "tableNumber": "T8",
+    "capacity": 6,
+    "position": {
+      "x": 85,
+      "y": 50
+    },
+    "id": "b359e1bc-2a16-472c-9f98-a95d46c65ad8"
+  },
+  {
+    "_id": "edd90a4a-d046-4d4d-8013-92e92fbe97f3",
+    "createdAt": "2026-06-13T06:24:33.193Z",
+    "updatedAt": "2026-06-13T06:24:33.193Z",
+    "restaurant": "957a671a-2672-4f1f-9fd2-514f039eb735",
+    "tableNumber": "T9",
+    "capacity": 8,
+    "position": {
+      "x": 85,
+      "y": 80
+    },
+    "id": "edd90a4a-d046-4d4d-8013-92e92fbe97f3"
+  },
+  {
+    "_id": "11bbe107-d06c-49af-8c29-2ceedfe1141e",
+    "createdAt": "2026-06-13T06:24:33.195Z",
+    "updatedAt": "2026-06-13T06:24:33.195Z",
+    "restaurant": "c390dfb4-5d91-4a6f-84ef-f6c2503c1e24",
+    "tableNumber": "T1",
+    "capacity": 2,
+    "position": {
+      "x": 15,
+      "y": 20
+    },
+    "id": "11bbe107-d06c-49af-8c29-2ceedfe1141e"
+  },
+  {
+    "_id": "6578e7f9-ab1a-4d3e-a0db-2216a37257e8",
+    "createdAt": "2026-06-13T06:24:33.195Z",
+    "updatedAt": "2026-06-13T06:24:33.195Z",
+    "restaurant": "c390dfb4-5d91-4a6f-84ef-f6c2503c1e24",
+    "tableNumber": "T2",
+    "capacity": 2,
+    "position": {
+      "x": 15,
+      "y": 50
+    },
+    "id": "6578e7f9-ab1a-4d3e-a0db-2216a37257e8"
+  },
+  {
+    "_id": "58699a52-32f5-4f46-ab68-cd0b855177b4",
+    "createdAt": "2026-06-13T06:24:33.196Z",
+    "updatedAt": "2026-06-13T06:24:33.196Z",
+    "restaurant": "c390dfb4-5d91-4a6f-84ef-f6c2503c1e24",
+    "tableNumber": "T3",
+    "capacity": 2,
+    "position": {
+      "x": 15,
+      "y": 80
+    },
+    "id": "58699a52-32f5-4f46-ab68-cd0b855177b4"
+  },
+  {
+    "_id": "d4909b86-5331-43f2-8ea1-4e5aea3912b7",
+    "createdAt": "2026-06-13T06:24:33.197Z",
+    "updatedAt": "2026-06-13T06:24:33.197Z",
+    "restaurant": "c390dfb4-5d91-4a6f-84ef-f6c2503c1e24",
+    "tableNumber": "T4",
+    "capacity": 4,
+    "position": {
+      "x": 50,
+      "y": 20
+    },
+    "id": "d4909b86-5331-43f2-8ea1-4e5aea3912b7"
+  },
+  {
+    "_id": "908fa04e-077d-4a1e-8d59-154ca62b97f1",
+    "createdAt": "2026-06-13T06:24:33.197Z",
+    "updatedAt": "2026-06-13T06:24:33.197Z",
+    "restaurant": "c390dfb4-5d91-4a6f-84ef-f6c2503c1e24",
+    "tableNumber": "T5",
+    "capacity": 4,
+    "position": {
+      "x": 50,
+      "y": 50
+    },
+    "id": "908fa04e-077d-4a1e-8d59-154ca62b97f1"
+  },
+  {
+    "_id": "39791f62-d415-4f56-954d-3055109647f2",
+    "createdAt": "2026-06-13T06:24:33.198Z",
+    "updatedAt": "2026-06-13T06:24:33.198Z",
+    "restaurant": "c390dfb4-5d91-4a6f-84ef-f6c2503c1e24",
+    "tableNumber": "T6",
+    "capacity": 4,
+    "position": {
+      "x": 50,
+      "y": 80
+    },
+    "id": "39791f62-d415-4f56-954d-3055109647f2"
+  },
+  {
+    "_id": "cbb85d19-d637-4e57-868f-231153f92a20",
+    "createdAt": "2026-06-13T06:24:33.199Z",
+    "updatedAt": "2026-06-13T06:24:33.199Z",
+    "restaurant": "c390dfb4-5d91-4a6f-84ef-f6c2503c1e24",
+    "tableNumber": "T7",
+    "capacity": 6,
+    "position": {
+      "x": 85,
+      "y": 20
+    },
+    "id": "cbb85d19-d637-4e57-868f-231153f92a20"
+  },
+  {
+    "_id": "c591c70e-e44a-4e98-b979-cbd8fcf2fa9d",
+    "createdAt": "2026-06-13T06:24:33.200Z",
+    "updatedAt": "2026-06-13T06:24:33.200Z",
+    "restaurant": "c390dfb4-5d91-4a6f-84ef-f6c2503c1e24",
+    "tableNumber": "T8",
+    "capacity": 6,
+    "position": {
+      "x": 85,
+      "y": 50
+    },
+    "id": "c591c70e-e44a-4e98-b979-cbd8fcf2fa9d"
+  },
+  {
+    "_id": "2472da05-c9a1-4d94-8c8c-3f46662f95c4",
+    "createdAt": "2026-06-13T06:24:33.200Z",
+    "updatedAt": "2026-06-13T06:24:33.200Z",
+    "restaurant": "c390dfb4-5d91-4a6f-84ef-f6c2503c1e24",
+    "tableNumber": "T9",
+    "capacity": 8,
+    "position": {
+      "x": 85,
+      "y": 80
+    },
+    "id": "2472da05-c9a1-4d94-8c8c-3f46662f95c4"
+  },
+  {
+    "_id": "d79268d9-cf5e-4bd3-82cc-e76e0ea127f4",
+    "createdAt": "2026-06-13T06:24:33.202Z",
+    "updatedAt": "2026-06-13T06:24:33.202Z",
+    "restaurant": "793ddeea-75cc-41cc-bbda-c36bf8867c7a",
+    "tableNumber": "T1",
+    "capacity": 2,
+    "position": {
+      "x": 15,
+      "y": 20
+    },
+    "id": "d79268d9-cf5e-4bd3-82cc-e76e0ea127f4"
+  },
+  {
+    "_id": "ace5f6d1-f91f-46a7-b900-042616fa4bb9",
+    "createdAt": "2026-06-13T06:24:33.203Z",
+    "updatedAt": "2026-06-13T06:24:33.203Z",
+    "restaurant": "793ddeea-75cc-41cc-bbda-c36bf8867c7a",
+    "tableNumber": "T2",
+    "capacity": 2,
+    "position": {
+      "x": 15,
+      "y": 50
+    },
+    "id": "ace5f6d1-f91f-46a7-b900-042616fa4bb9"
+  },
+  {
+    "_id": "0c58efd2-c9a6-43ff-987d-bfae45ea8b83",
+    "createdAt": "2026-06-13T06:24:33.203Z",
+    "updatedAt": "2026-06-13T06:24:33.203Z",
+    "restaurant": "793ddeea-75cc-41cc-bbda-c36bf8867c7a",
+    "tableNumber": "T3",
+    "capacity": 2,
+    "position": {
+      "x": 15,
+      "y": 80
+    },
+    "id": "0c58efd2-c9a6-43ff-987d-bfae45ea8b83"
+  },
+  {
+    "_id": "77bc24b8-6347-48ca-8f8f-df725386b15b",
+    "createdAt": "2026-06-13T06:24:33.204Z",
+    "updatedAt": "2026-06-13T06:24:33.204Z",
+    "restaurant": "793ddeea-75cc-41cc-bbda-c36bf8867c7a",
+    "tableNumber": "T4",
+    "capacity": 4,
+    "position": {
+      "x": 50,
+      "y": 20
+    },
+    "id": "77bc24b8-6347-48ca-8f8f-df725386b15b"
+  },
+  {
+    "_id": "e2dfc2be-1e18-495e-b0cd-00cd18ab6ec5",
+    "createdAt": "2026-06-13T06:24:33.205Z",
+    "updatedAt": "2026-06-13T06:24:33.205Z",
+    "restaurant": "793ddeea-75cc-41cc-bbda-c36bf8867c7a",
+    "tableNumber": "T5",
+    "capacity": 4,
+    "position": {
+      "x": 50,
+      "y": 50
+    },
+    "id": "e2dfc2be-1e18-495e-b0cd-00cd18ab6ec5"
+  },
+  {
+    "_id": "93252279-e027-46a9-9643-eb72a38c8644",
+    "createdAt": "2026-06-13T06:24:33.206Z",
+    "updatedAt": "2026-06-13T06:24:33.206Z",
+    "restaurant": "793ddeea-75cc-41cc-bbda-c36bf8867c7a",
+    "tableNumber": "T6",
+    "capacity": 4,
+    "position": {
+      "x": 50,
+      "y": 80
+    },
+    "id": "93252279-e027-46a9-9643-eb72a38c8644"
+  },
+  {
+    "_id": "434c9747-d6c6-4ba3-be9f-217d96f19852",
+    "createdAt": "2026-06-13T06:24:33.207Z",
+    "updatedAt": "2026-06-13T06:24:33.207Z",
+    "restaurant": "793ddeea-75cc-41cc-bbda-c36bf8867c7a",
+    "tableNumber": "T7",
+    "capacity": 6,
+    "position": {
+      "x": 85,
+      "y": 20
+    },
+    "id": "434c9747-d6c6-4ba3-be9f-217d96f19852"
+  },
+  {
+    "_id": "7fa9d286-9e3c-4e74-8202-f59e9367e2af",
+    "createdAt": "2026-06-13T06:24:33.208Z",
+    "updatedAt": "2026-06-13T06:24:33.208Z",
+    "restaurant": "793ddeea-75cc-41cc-bbda-c36bf8867c7a",
+    "tableNumber": "T8",
+    "capacity": 6,
+    "position": {
+      "x": 85,
+      "y": 50
+    },
+    "id": "7fa9d286-9e3c-4e74-8202-f59e9367e2af"
+  },
+  {
+    "_id": "a0ad9975-7f00-4bb0-824e-7d345409f96f",
+    "createdAt": "2026-06-13T06:24:33.209Z",
+    "updatedAt": "2026-06-13T06:24:33.209Z",
+    "restaurant": "793ddeea-75cc-41cc-bbda-c36bf8867c7a",
+    "tableNumber": "T9",
+    "capacity": 8,
+    "position": {
+      "x": 85,
+      "y": 80
+    },
+    "id": "a0ad9975-7f00-4bb0-824e-7d345409f96f"
+  }
+]

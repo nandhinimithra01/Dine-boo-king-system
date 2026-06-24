@@ -1,0 +1,86 @@
+[
+  {
+    "_id": "a682e390-159c-4ed5-8877-03fd8f52081a",
+    "createdAt": "2026-06-13T06:24:33.179Z",
+    "updatedAt": "2026-06-13T06:24:33.180Z",
+    "name": "L'Aura - Fine Dining",
+    "description": "An elegant, Michelin-starred French and Italian culinary experience. Designed with classic architecture, soft jazz, and an extensive wine cellar.",
+    "cuisine": "French-Italian",
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80",
+    "address": "7th Avenue, Luxury District",
+    "phone": "+1 555-0192",
+    "priceRange": "$$$$",
+    "slots": [
+      "12:00 PM",
+      "02:00 PM",
+      "06:00 PM",
+      "08:00 PM",
+      "10:00 PM"
+    ],
+    "id": "a682e390-159c-4ed5-8877-03fd8f52081a"
+  },
+  {
+    "_id": "957a671a-2672-4f1f-9fd2-514f039eb735",
+    "createdAt": "2026-06-13T06:24:33.187Z",
+    "updatedAt": "2026-06-13T06:24:33.187Z",
+    "name": "Spice Oasis - Buffet & Grill",
+    "description": "A grandiose international buffet presenting live tandoor, fresh seafood, teppanyaki grills, and a 20-foot dessert wall.",
+    "cuisine": "Global Buffet",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+    "address": "Grand Plaza, Ground Floor",
+    "phone": "+1 555-0134",
+    "priceRange": "$$$",
+    "slots": [
+      "12:00 PM",
+      "01:30 PM",
+      "03:00 PM",
+      "07:00 PM",
+      "08:30 PM",
+      "10:00 PM"
+    ],
+    "id": "957a671a-2672-4f1f-9fd2-514f039eb735"
+  },
+  {
+    "_id": "c390dfb4-5d91-4a6f-84ef-f6c2503c1e24",
+    "createdAt": "2026-06-13T06:24:33.194Z",
+    "updatedAt": "2026-06-13T06:24:33.194Z",
+    "name": "The Glasshouse Café",
+    "description": "Sunlit botanical sanctuary serving specialty single-origin coffees, organic wraps, homemade croissants, and fresh green salads.",
+    "cuisine": "Cafe & Pastries",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80",
+    "address": "Garden Arcade, Block B",
+    "phone": "+1 555-0177",
+    "priceRange": "$$",
+    "slots": [
+      "09:00 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "03:00 PM",
+      "05:00 PM"
+    ],
+    "id": "c390dfb4-5d91-4a6f-84ef-f6c2503c1e24"
+  },
+  {
+    "_id": "793ddeea-75cc-41cc-bbda-c36bf8867c7a",
+    "createdAt": "2026-06-13T06:24:33.201Z",
+    "updatedAt": "2026-06-13T06:24:33.201Z",
+    "name": "Altitude 45 - Rooftop Grill",
+    "description": "Located on the 45th floor, offering breathtaking panoramic skyline views, open-fire charcoal steaks, and bespoke craft cocktails.",
+    "cuisine": "Steakhouse & Rooftop",
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?auto=format&fit=crop&w=800&q=80",
+    "address": "Sky Tower, Penthouse Level",
+    "phone": "+1 555-0185",
+    "priceRange": "$$$$",
+    "slots": [
+      "06:00 PM",
+      "08:00 PM",
+      "10:00 PM",
+      "12:00 AM"
+    ],
+    "id": "793ddeea-75cc-41cc-bbda-c36bf8867c7a"
+  }
+]
